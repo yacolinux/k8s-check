@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / npx artifacts (MCP server)
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Secrets / config
+*.kubeconfig
+*.kubeconf
+*.pem
+*.key
+.env
+
+# Runtime
+settings.json
